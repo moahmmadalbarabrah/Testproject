@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPYNB to HTML - Converted Notebook</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        .cell {
+            margin-bottom: 1em;
+            border-left: 4px solid #f0f0f0;
+            padding-left: 1em;
+        }
+        .cell-markdown {
+            border-left-color: #2196F3;
+        }
+        .cell-code {
+            border-left-color: #4CAF50;
+        }
+        .cell-raw {
+            border-left-color: #FF9800;
+        }
+        .cell-type {
+            font-size: 0.8em;
+            color: #666;
+            margin-bottom: 0.5em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .code-block {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 1em;
+            font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+        .markdown-content {
+            line-height: 1.6;
+        }
+        .markdown-content h1,
+        .markdown-content h2,
+        .markdown-content h3,
+        .markdown-content h4,
+        .markdown-content h5,
+        .markdown-content h6 {
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+        .markdown-content code {
+            background-color: #f1f3f4;
+            padding: 0.2em 0.4em;
+            border-radius: 3px;
+            font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+            font-size: 0.9em;
+        }
+        .raw-content {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 1em;
+            font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+        }
+        .notebook-title {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 1em;
+            margin-bottom: 2em;
+        }
+        .cell-execution-count {
+            color: #666;
+            font-size: 0.8em;
+            margin-bottom: 0.5em;
+        }
+        .output-image {
+            max-width: 100%;
+            margin-top: 0.5em;
+        }
+        .html-output {
+            margin-top: 0.5em;
+        }
+        .html-output table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .html-output th, .html-output td {
+            border: 1px solid #ddd;
+            padding: 0.5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="notebook-title">
+        <h1>Converted Notebook</h1>
+        <p>Converted from IPYNB format</p>
+    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h1>🐍 Programming Assignment III: Functions in Python</h1><br><br><strong>Instructions:</strong><br>- Complete each of the five exercises by writing a function as described.<br>- Do not modify the test cases provided.<br>- Your function should produce the expected output shown in each example.<br>- Use comments in your code and markdown blocks to explain your logic!!<br>- Do not use global variables.<br>- Run the notebook after completing each exercise to check your work and submit .html report to Canvas.</div>    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h2>Exercise 1: Even or Odd Counter</h2><br>Write a function <code>count_even_odd(numbers)</code> that takes a list of integers and returns the number of even and odd numbers.</div>    </div>
+    <div class="cell cell-code">
+        <div class="cell-type">code cell</div>        <div class="code-block"># TODO: Write your function here
+def count_even_odd(numbers):
+    even_count = 0
+    odd_count = 0
+    for num in numbers:
+        if num % 2 == 0:
+            even_count +=1
+        else:
+            odd_count +=1
+    return (even_count, odd_count)
+
+# Test cases (do not modify)
+print(count_even_odd([1, 2, 3, 4, 5]))  # Expected: (2, 3)
+print(count_even_odd([2, 4, 6]))        # Expected: (3, 0)4</div>    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h2>Exercise 2: City Temperature Tracker</h2><br><br>In this exercise, you’ll write a function that helps track and analyze city temperatures.<br><br><h3>Your Task:</h3><br>Write a function called <code>analyze_temperatures(city, temps_in_f)</code> that takes:<br><br>- <code>city</code>: a string representing the name of a city  <br>- <code>temps_in_f</code>: a <strong>list of numbers</strong> representing daily temperatures in <strong>Fahrenheit</strong><br><br>Your function should:<br><br>1. Convert each temperature in the list from <strong>Fahrenheit to Celsius</strong> using the formula:  <br>   $ <br>   C = (F - 32) \times \frac{5}{9}<br>   $ <br><br>2. Calculate:<br>   - The <strong>average</strong> temperature in Celsius  <br>   - The <strong>highest</strong> temperature in Celsius  <br>   - The <strong>lowest</strong> temperature in Celsius  <br><br>3. Print a sentence using this format:<br></div>    </div>
+    <div class="cell cell-code">
+        <div class="cell-type">code cell</div>        <div class="cell-execution-count">In [11]:</div>        <div class="code-block"># TODO: Write your functions here
+def analyze_temperatures(city, temps_in_f):
+    
+    temps_in_c = []
+    
+    
+    for temp in temps_in_f:
+        celsius = (temp - 32) * 5/9
+        temps_in_c.append(celsius)
+    
+    
+    avg_c = sum(temps_in_c) / len(temps_in_c)
+    high_c = max(temps_in_c)
+    low_c = min(temps_in_c)
+    
+    
+    print(f"In {city}, the average temperature was {avg_c:.1f}°C, with a high of {high_c:.1f}°C and a low of {low_c:.1f}°C.")
+    
+# Test case (do not modify)
+analyze_temperatures("Berlin", [70, 75, 80]) # Expected Output:
+# In Berlin, the average temperature was 23.9°C, with a high of 26.7°C and a low of 21.1°C.</div>        <div style="margin-top: 0.5em;">            <div class="code-block" style="background-color: #f0f0f0;">
+                <strong>Output:</strong><br>
+                In Berlin, the average temperature was 23.9°C, with a high of 26.7°C and a low of 21.1°C.
+
+            </div>        </div>    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h2>Exercise 3: Secret Code Encoder</h2><br>Write two functions:<br>- <code>encode_message(message)</code> replaces vowels with symbols: a→@, e→3, i→!, o→0, u→#<br>- <code>decode_message(encoded)</code> converts the symbols back to the original vowels.</div>    </div>
+    <div class="cell cell-code">
+        <div class="cell-type">code cell</div>        <div class="code-block"># TODO: Write your functions here
+def encode_message(message):
+    encoded = ""
+    for ch in message:
+        if ch == "a":
+            encoded += "@"
+        elif ch == "e":
+            encoded += "3"
+        elif ch == "i":
+            encoded += "!"
+        elif ch == "o":
+            encoded += "0"
+        elif ch == "u":
+            encoded += "#"
+        else:
+            encoded += ch
+    return encoded
+
+# Test cases (do not modify)
+print(encode_message("hello world"))      # Expected: h3ll0 w0rld
+print(decode_message("h3ll0 w0rld"))      # Expected: hello world
+</div>    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h2>Exercise 4: Custom Calculator</h2><br>Write a function <code>custom_calculator(a, b, operation)</code> that performs the selected operation on two numbers.<br>- Supported operations: 'add', 'subtract', 'multiply', 'divide'<br>- Print the operation and result in a readable sentence.<br>- Handle division by zero.</div>    </div>
+    <div class="cell cell-code">
+        <div class="cell-type">code cell</div>        <div class="code-block"># TODO: Write your function here
+def custom_calculator(a, b, operation):
+    if operation == "add":
+        result = a + b
+        print(f"Adding {a} and {b} gives {result}")
+    elif operation == "subtract":
+        result = a - b
+        print(f"Subtracting {b} from {a} gives {result}")
+    elif operation == "multiply":
+        result = a * b
+        print(f"Multiplying {a} and {b} gives {result}")
+    elif operation == "divide":
+        if b == 0:
+            print("Cannot divide by zero")
+        else:
+            result = a / b
+            print(f"Dividing {a} by {b} gives {result}")
+    else:
+        print("Invalid operation")
+
+# Test cases (do not modify)
+# Expected: Adding 5 and 3 gives 8
+custom_calculator(5, 3, "add")
+
+# Expected: Dividing 10 by 2 gives 5.0
+custom_calculator(10, 2, "divide")
+
+# Expected: Cannot divide by zero
+custom_calculator(7, 0, "divide")
+</div>    </div>
+    <div class="cell cell-markdown">
+        <div class="cell-type">markdown cell</div>        <div class="markdown-content"><h2>Exercise 5: Silly Story Generator</h2><br>Write a function <code>generate_story(name, place, object, emotion)</code> that:<br>- Capitalizes the first letter of the name (check capitalize() function in Python).<br>- Converts the emotion to ALL CAPS<br>- Returns a multi-line string using all inputs.</div>    </div>
+    <div class="cell cell-code">
+        <div class="cell-type">code cell</div>        <div class="code-block"># TODO: Write your function here
+def generate_story(name, place, object, emotion):
+    
+    name = name.capitalize()
+    
+    emotion = emotion.upper()
+    
+   
+    story = f"""One day, {name} went to {place} with a {object} in hand.
+Suddenly, they felt {emotion}!!!
+It was the beginning of something unexpected..."""
+
+# Test case (do not modify)
+# Expected:
+# One day, Lena went to library with a banana in hand.
+# Suddenly, they felt SURPRISE!!!.
+# It was the beginning of something unexpected...
+print(generate_story("lena", "library", "banana", "surprise"))
+</div>    </div>
+</body>
+</html>
